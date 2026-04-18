@@ -1,0 +1,40 @@
+header h1{
+    background-color: rgb(163, 231, 224);
+    height: 1.4cm;margin:0cqmax;
+    width: 100%;
+    padding:50px;
+    position:   relative;
+    text-align: center;
+    font-family: cursive;
+    background-color:rgb(32, 31, 31);
+    color: white;
+      
+    
+}
+button{
+    color: rgb(14, 13, 13);
+    height: 1cm;
+    width: 3cm;
+     border: none;
+     border-radius: 15px;
+     cursor: pointer;
+
+}
+button:hover{
+    background-color: rgb(153, 144, 144);
+}
+
+ 
+body{
+    background-color: rgb(116, 112, 113);
+}
+body{
+    text-align: center;
+}
+input{
+    border-radius:1cm;
+    cursor: pointer;
+}
+h1  {
+    font-family:monospace; 
+}
